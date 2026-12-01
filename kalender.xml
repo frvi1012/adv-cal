@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Konfiguration des Adventskalenders.
+
+  So passt du etwas an:
+  - Reihenfolge ändern: Die Zahl im Attribut tag="..." bestimmt, hinter welchem Türchen
+    der Eintrag liegt. Tausche einfach die Zahlen. Jede Zahl von 1 bis 24 kommt genau einmal vor.
+  - kurz:  Stichwort, das nach dem Öffnen auf dem Türchen steht (am besten 1 bis 2 Wörter).
+  - art:   Kleines Etikett im Fenster, zum Beispiel Gutschein, Zum Auspacken, Highlight.
+  - titel: Überschrift im geöffneten Fenster.
+  - text:  Der Text darunter, in der Ich-Form an sie.
+  Sonderzeichen: & schreibst du als &amp; und < als &lt;
+-->
+<kalender jahr="2026">
+  <kopf>
+    <titel>Adventskalender für Alex</titel>
+    <untertitel>24 kleine Überraschungen, eine für jeden Tag bis Weihnachten.</untertitel>
+    <nach-weihnachten>Frohe Weihnachten. Alle Türchen stehen offen.</nach-weihnachten>
+  </kopf>
+
+  <tuerchen tag="1" kurz="Massage" art="Gutschein">
+    <titel>Eine Massage von mir</titel>
+    <text>Nur für dich, einzulösen, wann immer du Lust hast.</text>
+  </tuerchen>
+  <tuerchen tag="2" kurz="Kräutersamen" art="Zum Auspacken">
+    <titel>Kräutersamen mit Töpfchen</titel>
+    <text>Etwas für deine Kräuterecke. Das Päckchen bekommst du heute von mir.</text>
+  </tuerchen>
+  <tuerchen tag="3" kurz="Tee" art="Zum Auspacken">
+    <titel>Eine neue Sorte Tee</titel>
+    <text>Zum Ausprobieren. Die erste Tasse gibt es heute Abend.</text>
+  </tuerchen>
+  <tuerchen tag="4" kurz="Playlist" art="Für heute Abend">
+    <titel>Konzert-Playlist und Tanzen</titel>
+    <text>Heute läuft deine Playlist, und wir tanzen im Wohnzimmer.</text>
+  </tuerchen>
+  <tuerchen tag="5" kurz="Badekugel" art="Zum Auspacken">
+    <titel>Eine Badekugel</titel>
+    <text>Für einen ruhigen Abend. Das Päckchen bekommst du heute von mir.</text>
+  </tuerchen>
+  <tuerchen tag="6" kurz="Sauna" art="Highlight, Gutschein">
+    <titel>Ein Saunabesuch</titel>
+    <text>Allein oder mit mir, das entscheidest du. Such dir den Tag aus.</text>
+  </tuerchen>
+  <tuerchen tag="7" kurz="Gesichtsmaske" art="Zum Auspacken">
+    <titel>Eine Gesichtsmaske</titel>
+    <text>Für deinen Wellness-Abend. Das Päckchen bekommst du heute von mir.</text>
+  </tuerchen>
+  <tuerchen tag="8" kurz="Kochabend" art="Gutschein">
+    <titel>Ich koche dein Lieblingsessen</titel>
+    <text>Du suchst aus, was es gibt. Ich übernehme alles andere.</text>
+  </tuerchen>
+  <tuerchen tag="9" kurz="Kreativset" art="Zum Auspacken">
+    <titel>Etwas zum Kreativsein</titel>
+    <text>Pinsel oder Modelliermasse für freie Stunden. Das Päckchen bekommst du heute von mir.</text>
+  </tuerchen>
+  <tuerchen tag="10" kurz="Zimmerpflanze" art="Zum Auspacken">
+    <titel>Eine neue Pflanze</titel>
+    <text>Für dein Zuhause. Die übergebe ich dir heute.</text>
+  </tuerchen>
+  <tuerchen tag="11" kurz="Wasserfall" art="Ausflugsidee">
+    <titel>Ein Ausflug zum Wasserfall</titel>
+    <text>Pfalz, Hessen oder Baden-Württemberg: Such dir einen Wasserfall aus, wir fahren hin.</text>
+  </tuerchen>
+  <tuerchen tag="12" kurz="Töpfern" art="Highlight, Gutschein">
+    <titel>Töpfern oder Keramik bemalen</titel>
+    <text>Ein Nachmittag nur für dich. Wir gehen zusammen hin, sobald ein Termin passt.</text>
+  </tuerchen>
+  <tuerchen tag="13" kurz="Handwärmer" art="Zum Auspacken">
+    <titel>Handwärmer für kalte Tage</titel>
+    <text>Ein Vorgeschmack auf das, was noch kommt: Skifahren und Surfen.</text>
+  </tuerchen>
+  <tuerchen tag="14" kurz="Yoga" art="Für heute Abend">
+    <titel>Yoga-Abend zu Hause</titel>
+    <text>Matte raus, Handy aus. Heute Abend nehmen wir uns Zeit.</text>
+  </tuerchen>
+  <tuerchen tag="15" kurz="Kuschelsocken" art="Zum Auspacken">
+    <titel>Kuschelsocken</titel>
+    <text>Für kalte Füße. Das Päckchen bekommst du heute von mir.</text>
+  </tuerchen>
+  <tuerchen tag="16" kurz="Botanischer Garten" art="Gutschein">
+    <titel>Ein Besuch im Botanischen Garten</titel>
+    <text>Der Eintritt geht auf mich. Wir suchen uns einen schönen Tag aus.</text>
+  </tuerchen>
+  <tuerchen tag="17" kurz="Straßburg" art="Ausflugsidee">
+    <titel>Ein Wochenende in Straßburg</titel>
+    <text>Den Termin suchen wir gemeinsam aus.</text>
+  </tuerchen>
+  <tuerchen tag="18" kurz="Trampolinhalle" art="Highlight, Gutschein">
+    <titel>Eine Stunde Trampolinhalle</titel>
+    <text>Wir springen gemeinsam. Du bestimmst den Tag.</text>
+  </tuerchen>
+  <tuerchen tag="19" kurz="Duftkerze" art="Zum Auspacken">
+    <titel>Eine Duftkerze</titel>
+    <text>Für gemütliche Abende. Das Päckchen bekommst du heute von mir.</text>
+  </tuerchen>
+  <tuerchen tag="20" kurz="Schlittschuh" art="Gutschein">
+    <titel>Schlittschuhlaufen</titel>
+    <text>Der Eintritt geht auf mich. Wir gehen, sobald es bei uns passt.</text>
+  </tuerchen>
+  <tuerchen tag="21" kurz="Surf-Trip" art="Ausflugsidee">
+    <titel>Ein Surf-Trip im Sommer</titel>
+    <text>Board und Wetsuit planen wir zusammen.</text>
+  </tuerchen>
+  <tuerchen tag="22" kurz="Zeitschrift" art="Zum Auspacken">
+    <titel>Eine Zeitschrift für ruhige Stunden</titel>
+    <text>Rund um Pflanzen und Kräuter. Die bekommst du heute von mir.</text>
+  </tuerchen>
+  <tuerchen tag="23" kurz="Konzert" art="Gutschein">
+    <titel>Ein Konzert, das wir zusammen aussuchen</titel>
+    <text>Du schlägst vor, ich besorge die Karten.</text>
+  </tuerchen>
+  <tuerchen tag="24" kurz="Wunsch-Tag" art="Highlight, Gutschein">
+    <titel>Ein Tag, an dem du alles bestimmst</titel>
+    <text>Frohe Weihnachten. Heute entscheidest du, was wir machen.</text>
+  </tuerchen>
+</kalender>
