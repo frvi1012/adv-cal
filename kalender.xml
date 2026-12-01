@@ -18,29 +18,29 @@
     <nach-weihnachten>Frohe Weihnachten. Alle Türchen stehen offen.</nach-weihnachten>
   </kopf>
 
-  <tuerchen tag="1" kurz="Massage" art="Gutschein">
+  <tuerchen tag="1" kurz="Massage" art="Für heute Abend">
     <titel>Eine Massage von mir</titel>
-    <text>Nur für dich, einzulösen, wann immer du Lust hast.</text>
+    <text>Nur für dich, einzulösen, wann immer du heute Lust hast.</text>
   </tuerchen>
-  <tuerchen tag="2" kurz="Kräutersamen" art="Zum Auspacken">
-    <titel>Kräutersamen mit Töpfchen</titel>
-    <text>Etwas für deine Kräuterecke. Das Päckchen bekommst du heute von mir.</text>
+  <tuerchen tag="2" kurz="Kochabend" art="Gutschein">
+    <titel>Ich koche dein Lieblingsessen</titel>
+    <text>Du suchst aus, was es gibt. Ich übernehme alles andere.</text>
   </tuerchen>
-  <tuerchen tag="3" kurz="Tee" art="Zum Auspacken">
-    <titel>Eine neue Sorte Tee</titel>
-    <text>Zum Ausprobieren. Die erste Tasse gibt es heute Abend.</text>
+  <tuerchen tag="3" kurz="Freier Abend" art="Gutschein">
+    <titel>Ein Abend ohne Pflichten</titel>
+    <text>Ich übernehme einen Abend lang Kochen, Abwasch und Aufräumen. Du legst die Füße hoch und suchst dir den Tag aus.</text>
   </tuerchen>
-  <tuerchen tag="4" kurz="Playlist" art="Für heute Abend">
-    <titel>Konzert-Playlist und Tanzen</titel>
-    <text>Heute läuft deine Playlist, und wir tanzen im Wohnzimmer.</text>
-  </tuerchen>
-  <tuerchen tag="5" kurz="Badekugel" art="Zum Auspacken">
+    <tuerchen tag="4" kurz="Badekugel" art="Zum Auspacken">
     <titel>Eine Badekugel</titel>
     <text>Für einen ruhigen Abend. Das Päckchen bekommst du heute von mir.</text>
   </tuerchen>
+  <tuerchen tag="5" kurz="Playlist" art="Für heute Abend">
+    <titel>Konzert-Playlist und Tanzen</titel>
+    <text>Heute läuft deine Playlist, und wir tanzen im Wohnzimmer.</text>
+  </tuerchen>
   <tuerchen tag="6" kurz="Sauna" art="Highlight, Gutschein">
     <titel>Ein Saunabesuch</titel>
-    <text>Allein oder mit mir, das entscheidest du. Such dir den Tag aus.</text>
+    <text>Such dir den Tag aus.</text>
   </tuerchen>
   <tuerchen tag="7" kurz="Gesichtsmaske" art="Zum Auspacken">
     <titel>Eine Gesichtsmaske</titel>
