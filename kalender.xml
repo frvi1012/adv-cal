@@ -34,10 +34,10 @@
     <titel>Eine Badekugel</titel>
     <text>Für einen ruhigen Abend. Das Päckchen bekommst du heute von mir.</text>
   </tuerchen>
-  <tuerchen tag="5" kurz="Playlist" art="Für heute Abend">
-    <titel>Konzert-Playlist und Tanzen</titel>
-    <text>Heute läuft deine Playlist, und wir tanzen im Wohnzimmer.</text>
-  </tuerchen>
+  <tuerchen tag="5" kurz="Peeling-Handschuh" art="Zum Auspacken">
+  <titel>Ein Peeling-Handschuh für dich</titel>
+  <text>Für einen Wellness-Abend unter der Dusche. Nasse Haut, sanft kreisen, und danach fühlt sich alles ein bisschen weicher an. Das Päckchen bekommst du heute von mir.</text>
+</tuerchen>
   <tuerchen tag="6" kurz="Sauna" art="Highlight, Gutschein">
     <titel>Ein Saunabesuch</titel>
     <text>Such dir den Tag aus.</text>
