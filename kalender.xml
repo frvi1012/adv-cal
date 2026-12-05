@@ -38,10 +38,10 @@
   <titel>Ein Peeling-Handschuh für dich</titel>
   <text>Für einen Wellness-Abend unter der Dusche. Nasse Haut, sanft kreisen, und danach fühlt sich alles ein bisschen weicher an. Das Päckchen bekommst du heute von mir.</text>
 </tuerchen>
-  <tuerchen tag="6" kurz="Sauna" art="Highlight, Gutschein">
-    <titel>Ein Saunabesuch</titel>
-    <text>Such dir den Tag aus.</text>
-  </tuerchen>
+<tuerchen tag="6" kurz="Karamell-Mandeln" art="Zum Auspacken">
+  <titel>Salzige Karamell-Mandeln</titel>
+  <text>Weil Schokolade nichts für dich ist, gibt es heute etwas Knuspriges mit einem Hauch Salz. Die Tüte bekommst du heute von mir.</text>
+</tuerchen>
   <tuerchen tag="7" kurz="Gesichtsmaske" art="Zum Auspacken">
     <titel>Eine Gesichtsmaske</titel>
     <text>Für deinen Wellness-Abend. Das Päckchen bekommst du heute von mir.</text>
