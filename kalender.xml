@@ -42,10 +42,10 @@
   <titel>Salzige Karamell-Mandeln</titel>
   <text>Heute gibt es etwas Knuspriges mit einem Hauch Salz. Die Tüte bekommst du heute von mir.</text>
 </tuerchen>
-  <tuerchen tag="7" kurz="Gesichtsmaske" art="Zum Auspacken">
-    <titel>Eine Gesichtsmaske</titel>
-    <text>Für deinen Wellness-Abend. Das Päckchen bekommst du heute von mir.</text>
-  </tuerchen>
+  <tuerchen tag="7" kurz="Augen-Pads" art="Zum Auspacken">
+  <titel>Augen-Pads für eine kleine Pause</titel>
+  <text>Pads auflegen, Augen zu, zehn Minuten nichts tun müssen. Das Päckchen bekommst du heute von mir.</text>
+</tuerchen>
   <tuerchen tag="8" kurz="Kochabend" art="Gutschein">
     <titel>Ich koche dein Lieblingsessen</titel>
     <text>Du suchst aus, was es gibt. Ich übernehme alles andere.</text>
