@@ -54,9 +54,9 @@
     <titel>20 min kitzeln</titel>
     <text>Heute abend kannst du dich hinlegen und wirst aufrichtig für 20 min gekitzelt.</text>
   </tuerchen>
-  <tuerchen tag="10" kurz="Zimmerpflanze" art="Zum Auspacken">
-    <titel>Eine neue Pflanze</titel>
-    <text>Für dein Zuhause. Die übergebe ich dir heute.</text>
+  <tuerchen tag="10" kurz="Fußmassage" art="Gutschein">
+    <titel>Eine entspannende Fußmassage</titel>
+    <text>Du trägst so viel für uns, deshalb haben sich deine Füße eine Auszeit verdient!</text>
   </tuerchen>
   <tuerchen tag="11" kurz="Wasserfall" art="Ausflugsidee">
     <titel>Ein Ausflug zum Wasserfall</titel>
