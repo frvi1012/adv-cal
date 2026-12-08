@@ -46,13 +46,13 @@
   <titel>Augen-Pads für eine kleine Pause</titel>
   <text>Pads auflegen, Augen zu, zehn Minuten nichts tun müssen. Das Päckchen bekommst du heute von mir.</text>
 </tuerchen>
-  <tuerchen tag="8" kurz="Kochabend" art="Gutschein">
-    <titel>Ich koche dein Lieblingsessen</titel>
-    <text>Du suchst aus, was es gibt. Ich übernehme alles andere.</text>
-  </tuerchen>
-  <tuerchen tag="9" kurz="Kreativset" art="Zum Auspacken">
-    <titel>Etwas zum Kreativsein</titel>
-    <text>Pinsel oder Modelliermasse für freie Stunden. Das Päckchen bekommst du heute von mir.</text>
+  <tuerchen tag="8" kurz="Gebrannte Mandeln" art="Zum Auspacken">
+  <titel>Weihnachtsmarkt für zu Hause</titel>
+  <text>Gebrannte Mandeln, ganz ohne Gedränge und ohne Schlange. Such dir ein gemütliches Plätzchen auf dem Sofa, ich bringe dir die Tüte.</text>
+</tuerchen>
+  <tuerchen tag="9" kurz="Kitzeln" art="für heute Abend">
+    <titel>20 min kitzeln</titel>
+    <text>Heute abend kannst du dich hinlegen und wirst aufrichtig für 20 min gekitzelt.</text>
   </tuerchen>
   <tuerchen tag="10" kurz="Zimmerpflanze" art="Zum Auspacken">
     <titel>Eine neue Pflanze</titel>
