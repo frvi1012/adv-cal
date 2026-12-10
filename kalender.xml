@@ -58,13 +58,13 @@
     <titel>Eine entspannende Fußmassage</titel>
     <text>Du trägst so viel für uns, deshalb haben sich deine Füße eine Auszeit verdient!</text>
   </tuerchen>
-  <tuerchen tag="11" kurz="Wasserfall" art="Ausflugsidee">
-    <titel>Ein Ausflug zum Wasserfall</titel>
-    <text>Pfalz, Hessen oder Baden-Württemberg: Such dir einen Wasserfall aus, wir fahren hin.</text>
+  <tuerchen tag="11" kurz="Kuschelsocken" art="Zum Auspacken">
+    <titel>Kuschelsocken</titel>
+    <text>Für kalte Füße. Das Päckchen bekommst du heute von mir.</text>
   </tuerchen>
-  <tuerchen tag="12" kurz="Töpfern" art="Highlight, Gutschein">
-    <titel>Töpfern oder Keramik bemalen</titel>
-    <text>Ein Nachmittag nur für dich. Wir gehen zusammen hin, sobald ein Termin passt.</text>
+ <tuerchen tag="12" kurz="Duftkerze" art="Zum Auspacken">
+    <titel>Eine Duftkerze</titel>
+    <text>Für gemütliche Abende. Das Päckchen bekommst du heute von mir.</text>
   </tuerchen>
   <tuerchen tag="13" kurz="Handwärmer" art="Zum Auspacken">
     <titel>Handwärmer für kalte Tage</titel>
