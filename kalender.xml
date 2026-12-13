@@ -66,9 +66,9 @@
     <titel>Eine Duftkerze</titel>
     <text>Für gemütliche Abende. Das Päckchen bekommst du heute von mir.</text>
   </tuerchen>
-  <tuerchen tag="13" kurz="Handwärmer" art="Zum Auspacken">
-    <titel>Handwärmer für kalte Tage</titel>
-    <text>Ein Vorgeschmack auf das, was noch kommt: Skifahren und Surfen.</text>
+  <tuerchen tag="13" kurz="Kitzeln" art="für heute Abend">
+    <titel>20 min kitzeln</titel>
+    <text>Heute abend kannst du dich hinlegen und wirst aufrichtig für 20 min gekitzelt.</text>
   </tuerchen>
   <tuerchen tag="14" kurz="Yoga" art="Für heute Abend">
     <titel>Yoga-Abend zu Hause</titel>
