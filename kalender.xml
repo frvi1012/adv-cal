@@ -74,21 +74,21 @@
     <titel>Yoga-Abend zu Hause</titel>
     <text>Matte raus, Handy aus. Heute Abend nehmen wir uns Zeit.</text>
   </tuerchen>
-  <tuerchen tag="15" kurz="Kuschelsocken" art="Zum Auspacken">
-    <titel>Kuschelsocken</titel>
-    <text>Für kalte Füße. Das Päckchen bekommst du heute von mir.</text>
-  </tuerchen>
-  <tuerchen tag="16" kurz="Botanischer Garten" art="Gutschein">
-    <titel>Ein Besuch im Botanischen Garten</titel>
-    <text>Der Eintritt geht auf mich. Wir suchen uns einen schönen Tag aus.</text>
-  </tuerchen>
-  <tuerchen tag="17" kurz="Straßburg" art="Ausflugsidee">
-    <titel>Ein Wochenende in Straßburg</titel>
-    <text>Den Termin suchen wir gemeinsam aus.</text>
-  </tuerchen>
-  <tuerchen tag="18" kurz="Trampolinhalle" art="Highlight, Gutschein">
-    <titel>Eine Stunde Trampolinhalle</titel>
-    <text>Wir springen gemeinsam. Du bestimmst den Tag.</text>
+  <tuerchen tag="15" kurz="Sweet and Salty" art="Zum Auspacken">
+  <titel>Etwas Süßes und Salziges für dich</titel>
+  <text>Ein Snack mit dem richtigen Mix aus süß und salzig. Die Packung bekommst du heute von mir.</text>
+</tuerchen>
+  <tuerchen tag="16" kurz="Süßes" art="Zum Auspacken">
+  <titel>Heute bleiben wir süß/titel>
+  <text>Waffelkissen für zwischendurch. Die Packung bekommst du heute von mir.</text>
+</tuerchen>
+ <tuerchen tag="17" kurz="Beruhigende Creme" art="Zum Auspacken">
+  <titel>Eine beruhigende Feuchtigkeitscreme</titel>
+  <text>Für gestresste Haut nach kalten Tagen und langen Wochen. Die Creme bekommst du heute von mir.</text>
+</tuerchen>
+  <tuerchen tag="18" kurz="Heiße Schokolade" art="Zum Auspacken">
+    <titel>Für heute Abend</titel>
+    <text>Eine heiße Schokolade soll dir den Abend versüßen :) </text>
   </tuerchen>
   <tuerchen tag="19" kurz="Duftkerze" art="Zum Auspacken">
     <titel>Eine Duftkerze</titel>
