@@ -98,18 +98,18 @@
     <titel>Schlittschuhlaufen</titel>
     <text>Der Eintritt geht auf mich. Wir gehen, sobald es bei uns passt.</text>
   </tuerchen>
-  <tuerchen tag="21" kurz="Surf-Trip" art="Ausflugsidee">
-    <titel>Ein Surf-Trip im Sommer</titel>
-    <text>Board und Wetsuit planen wir zusammen.</text>
+  <tuerchen tag="21" kurz="Feine Bitter" art="Zum Auspacken">
+    <titel>Schokoloade</titel>
+    <text>Frau kann nie genug Schokolade haben</text>
   </tuerchen>
   <tuerchen tag="22" kurz="Zeitschrift" art="Zum Auspacken">
     <titel>Eine Zeitschrift für ruhige Stunden</titel>
     <text>Rund um Pflanzen und Kräuter. Die bekommst du heute von mir.</text>
   </tuerchen>
-  <tuerchen tag="23" kurz="Konzert" art="Gutschein">
-    <titel>Ein Konzert, das wir zusammen aussuchen</titel>
-    <text>Du schlägst vor, ich besorge die Karten.</text>
-  </tuerchen>
+  <tuerchen tag="23" kurz="Snack" art="Zum Auspacken">
+  <titel>Etwas Süßes für dich</titel>
+  <text>Die Packung bekommst du heute von mir.</text>
+</tuerchen>
   <tuerchen tag="24" kurz="Wunsch-Tag" art="Highlight, Gutschein">
     <titel>Ein Tag, an dem du alles bestimmst</titel>
     <text>Frohe Weihnachten. Heute entscheidest du, was wir machen.</text>
